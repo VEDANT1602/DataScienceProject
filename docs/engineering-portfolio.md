@@ -33,12 +33,8 @@ The shared question is whether a result can survive inspection and recovery. I s
 
 ## Earlier Projects
 
-The original projects remain available separately: [FormVision](https://github.com/VEDANT1602/FormVision), [LLM-Powered Knowledge Base](https://github.com/VEDANT1602/LLM-Powered-Knowledge-Base), [Cryptocurrency Sentiment Analysis](https://github.com/VEDANT1602/Cryptocurrency-Sentiment-Analysis-System), [Heart Disease Prediction](https://github.com/VEDANT1602/Heart-Disease-Prediction-System), and [Car Price Prediction](https://github.com/VEDANT1602/Sales-Prediction-of-Cars-using-ML). Their original commits, files and scope are preserved; migration did not newly execute or validate them.
+My [July 2021 catalog notebook](https://github.com/VEDANT1602/DataScienceProject/blob/a52fa4d2b60274a6d975cbbd10b75d89a8ebc8cf/Netflix_Project-8.ipynb) is the earliest example linked here. The [earlier-work directory](repository-directory.md#earlier-projects-visible-separately-on-my-account) lists the five projects recovered from my previous account, including [FormVision](https://github.com/VEDANT1602/FormVision) and the [knowledge-base prototype](https://github.com/VEDANT1602/LLM-Powered-Knowledge-Base).
 
-The car-price artifact is a co-authored ASU report by **Divyesh Rathod, Meet Shah and Vedant Thaker**. The [earlier-work directory](repository-directory.md#earlier-projects-visible-separately-on-my-account) and [archive manifest](../legacy/migration-manifest.json) retain the credits and source history. The recommendation and inference labs were published earlier in this portfolio; their original publication and measurement scope stay intact.
+Divyesh Rathod, Meet Shah and I co-authored the [ASU car-price report](https://github.com/VEDANT1602/Sales-Prediction-of-Cars-using-ML). The [archive manifest](../legacy/migration-manifest.json) records the source commits and file hashes.
 
-## Scope and Reproducibility
-
-The systems described above are **independent public implementations created in November 2026**. They contain no employer or customer code or data, and the reported results belong to the stated public-data protocol, fictional fixtures or declared hardware experiment. Professional employment outcomes require their original records; these projects demonstrate the engineering methods rather than reproducing a historical employer deployment.
-
-For the complete catalog, use the [repository directory](repository-directory.md). For the boundary between these implementations and historical profile claims, use the [LinkedIn evidence map](linkedin-evidence-map.md).
+The [portfolio home](../README.md) lists the source data for each featured experiment. The [experience map](linkedin-evidence-map.md) links the projects to related roles, and the [repository directory](repository-directory.md) indexes the older implementations.
