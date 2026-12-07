@@ -1,10 +1,10 @@
 # Temporal Recommendations
 
-The first MovieLens comparison could score only 869 of 8,471 positive test ratings. A user needed a learned factor and the target item had to exist in the training catalog. Serving the training popularity ranking to cold users brought the count to 8,291. This changes coverage. Whether personalization improves ranking is a separate comparison on the same eligible users and items. [Ranking and coverage results](reports/case-study.md) · [Metrics](reports/metrics.json)
-
-Popularity and PyTorch matrix factorization use a common chronological split and the full eligible catalog. The [data card](DATA_CARD.md) documents the GroupLens dataset and its terms.
+Only **869 of 8,471** positive test ratings were eligible for the warm-user comparison. On that subset, BPR’s mean NDCG@10 was **0.1636**, against **0.1377** for popularity. Serving a popularity fallback to cold users made 8,291 positives eligible. A rating being eligible for ranking does not tell us where the movie appeared in a top-ten list. [Ranking and coverage results](reports/case-study.md) · [Per-user scores](reports/per_user_test.csv)
 
 ![Full-catalog ranking result](reports/ranking.svg)
+
+Popularity and PyTorch matrix factorization use a common chronological split and the full eligible catalog. The [data card](DATA_CARD.md) documents the GroupLens dataset and its terms.
 
 ## Run it
 
@@ -61,12 +61,9 @@ python render_report.py
 | Secondary system audit | Frozen selected model for warm users, popularity fallback for users without positive training signal; explicitly labeled as an audit-driven diagnostic |
 | Uncertainty | Paired bootstrap over observed test users, not over training runs or future populations |
 
-The learned model is deliberately small. Its purpose is to make the protocol inspectable before introducing more complex sequential models, embedding services or ANN infrastructure. A stronger architecture would still have to satisfy the same temporal and candidate contracts.
-
-## How this relates to my engineering work
-
-This project demonstrates skills relevant to client-facing recommendation and ranking work: translating a vague request into a decision contract, building a transparent baseline, implementing a trainable model, defining eligible populations, detecting leakage risks, and communicating what the result does and does not support. Its public dataset and experiment are separate from any private company data or business results.
-
 ## Inspiration and attribution
 
-[Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) inspired the approach of learning a system by implementing its core. This project uses that direction rather than copying a tutorial. The code, fixture, evaluation protocol and report generator are original for this portfolio. The BPR objective is credited to [Rendle et al., UAI 2009](https://arxiv.org/abs/1205.2618); the dataset is credited to GroupLens under its separate terms.
+[Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) inspired the implementation format. The pairwise objective follows [Rendle et al., UAI 2009](https://arxiv.org/abs/1205.2618). GroupLens distributes the underlying ratings under its own [dataset terms](DATA_CARD.md).
+
+
+[Portfolio sources and dataset terms](../../docs/provenance.md)

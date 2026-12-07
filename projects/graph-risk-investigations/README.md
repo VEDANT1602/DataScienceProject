@@ -1,21 +1,10 @@
-# Graph Risk Investigations
+# Shared devices in a fraud-review queue
 
-**Would shared-device context change the review queue, or merely make it more complicated?**
+Adding seven days of prior customer–device links to the same boosted-tree model found 18 positive outcomes in 126 reviews, up from nine. Eight of those nine extra positives came before the simulated change in fraud behavior. Both queues used the same daily review budget. [Held-out predictions](reports/predictions.csv) · [Results by period](reports/metrics.json)
 
-I built this independent reference experiment to make that question inspectable. A transaction-only model can miss coordination between accounts. A full-dataset graph can appear to solve the problem while leaking connections from the future. The useful design question is which relationships were actually observable when the event was scored.
+![Review outcomes at fixed capacity on the synthetic holdout](reports/review-capacity.svg)
 
-This project adds prior customer-device graph features to an otherwise identical boosted-tree estimator. It includes benign shared-device confounders, unseen entity cohorts, delayed labels, a declared mechanism shift, a fixed daily review budget and analyst evidence cards.
-
-This is new portfolio work created in November 2026, with original synthetic data. It is separate from CSAA or client systems and does not validate past workplace performance or adoption figures. It implements graph features, not a graph neural network.
-
-## Read the story and inspect the evidence
-
-- [Executed case study](reports/case-study.md): review counts with and without prior graph context, including the period after the simulated shift.
-- [Numerical source of truth](reports/metrics.json) and [every held-out prediction](reports/predictions.csv).
-- [Analyst evidence cards](reports/investigation-cards.json), which intentionally omit outcome labels.
-- [Original packaged dataset](reports/data/transactions.csv.gz), [manifest](reports/data/manifest.json) and [data card](DATA_CARD.md).
-
-![Measured review outcomes](reports/review-capacity.svg)
+The generator includes legitimate users who share devices. For each transaction, the model can see only links created before its timestamp. Customer and device IDs are disjoint across splits. The experiment compares two feature sets on fictional events, with both the estimator and its settings held fixed. [Generator and data card](DATA_CARD.md) · [Investigation cards](reports/investigation-cards.json) · [Case study](reports/case-study.md)
 
 ## Run the complete experiment
 
@@ -27,7 +16,7 @@ python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python -m graph_risk demo --out reports
+python -m graph_risk demo --out runs/reproduction
 ```
 
 No API key, external dataset, model download or GPU is needed. To keep a fresh experiment separate from the committed run:
@@ -36,8 +25,6 @@ No API key, external dataset, model download or GPU is needed. To keep a fresh e
 python -m graph_risk demo --out runs/seed-42 --seed 42
 python -m graph_risk report --out runs/seed-42
 ```
-
-The seed is an input, not a target to search for a flattering result. The committed protocol fixes the estimator parameters before the experiment and keeps the comparison and its uncertainty visible.
 
 ## The framework
 
@@ -64,6 +51,6 @@ The existing [Point-in-time Risk](../point-in-time-risk/) project explores repla
 
 ## Sources and rights
 
-Primary conceptual references: [time-respecting graph features](https://arxiv.org/abs/2603.06632), [temporal-shift evaluation critique](https://arxiv.org/abs/2604.19514), [HGB API](https://scikit-learn.org/1.3/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html) and [average precision](https://scikit-learn.org/1.3/modules/generated/sklearn.metrics.average_precision_score.html). Their datasets, code and result numbers were not copied into this experiment.
+Primary conceptual references: [time-respecting graph features](https://arxiv.org/abs/2603.06632), [temporal-shift evaluation critique](https://arxiv.org/abs/2604.19514), [HGB API](https://scikit-learn.org/1.3/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html) and [average precision](https://scikit-learn.org/1.3/modules/generated/sklearn.metrics.average_precision_score.html).
 
 The original code and synthetic data are covered by the [MIT license](LICENSE). The implementation follows the build-and-explain direction of [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x).

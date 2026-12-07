@@ -1,0 +1,135 @@
+{
+  "source_sha256": "a086b690e534823d2d56292323d6e93079aabea1de118377e92203f84f049b56",
+  "input_rows": 7789,
+  "duplicate_rows": 2,
+  "distinct_rows": 7787,
+  "categories": {
+    "TV Show": 2410,
+    "Movie": 5377
+  },
+  "years_in_date_field": {
+    "2008": 2,
+    "2009": 2,
+    "2010": 1,
+    "2011": 13,
+    "2012": 3,
+    "2013": 11,
+    "2014": 25,
+    "2015": 88,
+    "2016": 443,
+    "2017": 1225,
+    "2018": 1685,
+    "2019": 2153,
+    "2020": 2009,
+    "2021": 117
+  },
+  "missing_values": {
+    "Show_Id": 0,
+    "Category": 0,
+    "Title": 0,
+    "Director": 2388,
+    "Cast": 718,
+    "Country": 507,
+    "Release_Date": 10,
+    "Rating": 7,
+    "Duration": 0,
+    "Type": 0,
+    "Description": 0
+  },
+  "matching_titles": {
+    "house_of_cards_exact_titles": 1,
+    "tom_cruise_cast_titles": 2,
+    "uk_comedy_movies": 85,
+    "india_tv_shows": 75,
+    "canada_tv14_movies": 26,
+    "r_tv_shows_after_2018": 1,
+    "movies_in_2010": 1,
+    "drama_movies_or_kids_tv_shows": 2520
+  },
+  "top_directors_by_credited_titles": [
+    [
+      "Jan Suter",
+      21
+    ],
+    [
+      "Raúl Campos",
+      19
+    ],
+    [
+      "Marcus Raboy",
+      16
+    ],
+    [
+      "Jay Karas",
+      15
+    ],
+    [
+      "Cathy Garcia-Molina",
+      13
+    ],
+    [
+      "Jay Chapman",
+      12
+    ],
+    [
+      "Martin Scorsese",
+      12
+    ],
+    [
+      "Youssef Chahine",
+      12
+    ],
+    [
+      "Steven Spielberg",
+      10
+    ],
+    [
+      "Anurag Kashyap",
+      9
+    ]
+  ],
+  "tv_country_credits": [
+    [
+      "United States",
+      866
+    ],
+    [
+      "United Kingdom",
+      256
+    ],
+    [
+      "Japan",
+      184
+    ],
+    [
+      "South Korea",
+      157
+    ],
+    [
+      "Canada",
+      126
+    ],
+    [
+      "France",
+      84
+    ],
+    [
+      "India",
+      75
+    ],
+    [
+      "Taiwan",
+      70
+    ],
+    [
+      "Australia",
+      60
+    ],
+    [
+      "Spain",
+      57
+    ]
+  ],
+  "maximum_movie_minutes": 312,
+  "maximum_tv_seasons": 16
+}

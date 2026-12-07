@@ -1,10 +1,8 @@
-# Point-in-time Risk
+# What the fraud queue knew at review time
 
-On the synthetic holdout, the event-time queue found 23 positive outcomes in 142 reviews. The baseline found 21 at the same capacity. The shifted-period queues tied. [Holdout predictions](artifacts/test_predictions.csv)
+On 3,045 held-out synthetic transactions, the event-time model found 23 positive outcomes in 142 reviews. Static logistic regression found 21. Restricting the comparison to the shifted period put the queues level. [Predictions](artifacts/test_predictions.csv) · [Metrics](artifacts/metrics.json)
 
-This is new independent portfolio work by Vedant Thaker. It demonstrates event-time feature engineering and evaluation discipline using **original synthetic transactions**. It does not reproduce an employer/client system or claim real fraud reduction.
-
-Start with the [executed case study](artifacts/REPORT.md), then inspect the [raw measured metrics](artifacts/metrics.json) and [holdout predictions](artifacts/test_predictions.csv).
+Model family matters here. Static boosting found 19 positives at the same capacity. The paired day-block interval for the event-time model's average-precision gain over logistic regression extended from −0.007 to +0.133. This single synthetic stream supplies a test of label timing and replay; it gives a limited basis for choosing a model. [Experiment report](artifacts/REPORT.md)
 
 ## Run it
 
@@ -16,7 +14,7 @@ python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python -m risklab demo --out artifacts
+python -m risklab demo --out runs/reproduction
 ```
 
 The demo generates 12,000 fictional events, records point-in-time features in SQLite, handles exact retries and late examples, runs a chronological model comparison, and writes the narrative and charts from the same `metrics.json` source. It needs no credentials, external dataset, paid API or GPU. The command prints the output location and test metrics.
@@ -33,7 +31,7 @@ python -m risklab unpack-data --out data/unpacked-transactions.csv
 # A fresh experiment, not a manual change to the published metrics:
 python -m risklab demo --out runs/seed-23 --seed 23
 # Regenerate the report and SVGs from existing measured results:
-python -m risklab report --out artifacts
+python -m risklab report --out runs/reproduction
 ```
 
 ## What is implemented
@@ -58,14 +56,12 @@ python -m risklab report --out artifacts
 | [tests/test_contracts.py](tests/test_contracts.py) | Leakage, retry, rollback, restart, late-data and evaluation contracts |
 | [data/DATA_CARD.md](data/DATA_CARD.md) | Grain, fields, license, synthetic mechanism and limitations |
 
-## What this does not establish
+## Reading the queue
 
-The labels were sampled from a published synthetic rule. A model that learns that mechanism has not demonstrated production fraud accuracy. The tiny single-writer SQLite service is not a distributed feature platform. Review metrics rank a daily offline queue and are not a production blocking threshold. No calibration, fairness validation, business costs, customer harm assessment or real-world adoption is claimed.
-
-The late policy favors stable historical decisions over use of out-of-order data. A real pilot would need representative data, observed label delays, an allowed-lateness contract and operational review costs before any financial or deployment recommendation.
+The SQLite ledger quarantines late events to keep earlier decisions reproducible. The generator supplies the eventual outcomes, which arrive after the transactions. A production comparison would need representative label delays, the review team's actual capacity and the costs of missed and unnecessary reviews.
 
 ## Attribution
 
-Conceptual inspiration: [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x), especially its database and distributed-systems categories. This implementation, its synthetic data mechanism, evaluation and reports are original. No tutorial code or third-party benchmark results were copied. Dependency APIs: [Python sqlite3](https://docs.python.org/3/library/sqlite3.html), [scikit-learn](https://scikit-learn.org/stable/).
+Conceptual inspiration: [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x), especially its database and distributed-systems categories. Dependency APIs: [Python sqlite3](https://docs.python.org/3/library/sqlite3.html), [scikit-learn](https://scikit-learn.org/stable/).
 
 Code and original synthetic data are provided under the [MIT License](LICENSE).

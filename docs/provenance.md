@@ -1,8 +1,6 @@
 # Original work, references and dataset terms
 
-This portfolio was developed for Vedant Thaker with AI implementation assistance. The problem framing and report structure draw on Vedant's supplied examples of decision-first analysis, evidence audits, explicit limitations and executive communication. The source prompts remain private.
-
-The implementations are new portfolio work. No past employment dates, customer adoption, business savings or workplace performance results are inferred from these experiments.
+Vedant Thaker supplied the problem framing and decision-analysis examples. AI tools assisted with implementation. The experiments below measure the public work samples. The [experience map](linkedin-evidence-map.md) identifies the historical work each sample illustrates.
 
 ## Conceptual starting points
 
@@ -10,7 +8,7 @@ The implementations are new portfolio work. No past employment dates, customer a
 
 Evidence Gate relates to the index's [RAG from Scratch](https://github.com/langchain-ai/rag-from-scratch) reference. Risk explores the availability and replay questions behind a database-backed ML workflow. Recommendations explores the index's neural-network and search/ranking themes.
 
-Tutorial code, tutorial benchmark numbers and third-party result narratives were not copied into these projects. References provide context; repository experiments provide the reported results.
+Each project links its reported figures to its own measured outputs.
 
 ## Data boundaries
 
@@ -21,7 +19,9 @@ Tutorial code, tutorial benchmark numbers and third-party result narratives were
 - **Approval Workflow Lab:** fictional SaaS tenants and authored protocol cases. The deterministic planner is not a tested LLM, and trusted principals simulate an upstream authentication boundary.
 - **Inference Systems Lab:** original local streaming fixtures, five fictional contracts and tiny seeded PyTorch tensors. Actual local CPU measurements remain separate from the subsequent free Colab Tesla T4 CUDA arithmetic run. vLLM serving, Nebius and Nsight paths remain unexecuted. Optional Colab/model use follows the linked provider/model terms.
 
-New project code is covered by the [MIT license](../LICENSE). Third-party data retains its own terms. The license does not relicense the preserved earlier notebook or any external data.
+The earlier Netflix exercise used an eleven-column local catalog CSV. The [revised notebook](../Netflix_Project-8.ipynb) includes aggregate output and an input checksum. Anyone with a licensed local copy can recalculate the queries with `python scripts/netflix_catalog.py path/to/catalog.csv` from the repository root. The original source rows stay outside the repository.
+
+New project code is covered by the [MIT license](../LICENSE). Third-party data retains its own terms. The historical notebook retains its original rights.
 
 ## New standalone fulfillment and agent experiments
 
@@ -29,7 +29,7 @@ The [repository directory](repository-directory.md) links Grocery Batch Planner,
 
 ## November 9 standalone collection
 
-The [22-project directory](new-projects-2026-11-09.md) and [source map](project-source-map.json) record the new independent implementations inspired by the three user-selected collections. Every selected entry has an exact source link and pinned commit. Source license uncertainty was handled through conceptual reference only: no upstream source program, dataset, weights, media, prose or reported result was imported. Each new repository contains its own fixtures, measured outputs, license and assistance disclosure. Public work samples demonstrate current methods and do not establish private deployments or historical resume outcomes.
+The [22-project directory](new-projects-2026-11-09.md) distinguishes the published repositories from the locally prepared studies. The [source map](project-source-map.json) records each topic reference and its commit. Each public project supplies its own fixtures, measured outputs, license and assistance disclosure.
 
 ## Historical repositories
 
