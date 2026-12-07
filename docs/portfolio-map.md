@@ -2,8 +2,6 @@
 
 The [Engineering Portfolio](engineering-portfolio.md) connects system design, implementation and recorded results across recommendations and fulfillment, fraud and claims review, and inference and training systems.
 
-**Here is how I frame, implement, evaluate and explain a system.** I start with a decision narrow enough to test, make the usual failure mode visible, build the boundary that addresses it, and keep the observed result beside its denominator and limitation. The next action follows from that evidence, including when the result favors caution.
-
 The thirty-five implemented projects have their own code, data contracts and recorded runs. Twenty-six are publicly available; nine remain prepared locally. The [November 9 directory](new-projects-2026-11-09.md) groups the 22 new case studies by their engineering questions and records publication state. The thirteen earlier public implementations are detailed below: seven standalone repositories and six bundled projects. The [repository directory](repository-directory.md) also links the five earlier projects restored as separate repositories, alongside their preserved archives. This progression makes my methods inspectable without presenting new experiments as historical employer or customer deployments.
 
 ## Choose the engineering question

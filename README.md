@@ -4,27 +4,9 @@ My first notebook in this collection explored the Netflix catalog in 2021. The n
 
 The [engineering portfolio](docs/engineering-portfolio.md) covers recommendations and fulfillment, fraud review, and inference. Use the [repository directory](docs/repository-directory.md) to find a standalone implementation. The [case-study index](docs/new-projects-2026-11-09.md) tracks the 13 published and nine locally prepared entries in the November collection.
 
-## Research working papers
+## Research papers and replication
 
-Public working-paper editions updated November 24, 2026.
-
-| Paper | Status | Research period (author-reported) | Research materials |
-| --- | --- | --- | --- |
-| [Distractor forecasting on two delayed-recall tasks](https://github.com/VEDANT1602/delayed-cue-recall/blob/main/manuscript.pdf) | Workshop candidate | October 28–November 18, 2026 | [Code and results](https://github.com/VEDANT1602/delayed-cue-recall/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/delayed-cue-recall/blob/main/study/PREPARATION.md) |
-| [Marker spacing and fixture heading](https://github.com/VEDANT1602/fixture-pose-correction/blob/main/manuscript.pdf) | Workshop candidate | September 19–October 1, 2026 | [Code and results](https://github.com/VEDANT1602/fixture-pose-correction/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/fixture-pose-correction/blob/main/study/PREPARATION.md) |
-| [One-hour flexibility on ARCHER2](https://github.com/VEDANT1602/carbon-aware-scheduling-replay/blob/main/manuscript.pdf) | Preprint and workshop candidate | September 19–October 1, 2026 | [Code and results](https://github.com/VEDANT1602/carbon-aware-scheduling-replay/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/carbon-aware-scheduling-replay/blob/main/study/PREPARATION.md) |
-| [Recovery of a missing classifier score from archived runs](https://github.com/VEDANT1602/materials-workflow-replay/blob/main/manuscript.pdf) | Archival reproducibility study | October 28–November 18, 2026 | [Code and results](https://github.com/VEDANT1602/materials-workflow-replay/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/materials-workflow-replay/blob/main/study/PREPARATION.md) |
-| [Width checks on five extrusion paths](https://github.com/VEDANT1602/bead-width-inspection/blob/main/manuscript.pdf) | Technical report | August 2–13, 2026 | [Code and results](https://github.com/VEDANT1602/bead-width-inspection/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/bead-width-inspection/blob/main/study/PREPARATION.md) |
-| [Solver choice for repeated lattice queries](https://github.com/VEDANT1602/lattice-fracture-calibration/blob/main/manuscript.pdf) | Numerical methods report | August 2–13, 2026 | [Code and results](https://github.com/VEDANT1602/lattice-fracture-calibration/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/lattice-fracture-calibration/blob/main/study/PREPARATION.md) |
-| [Two calibration readings on uniform magnetic strips](https://github.com/VEDANT1602/magnetic-cantilever-clearance/blob/main/manuscript.pdf) | Technical report | September 19–October 1, 2026 | [Code and results](https://github.com/VEDANT1602/magnetic-cantilever-clearance/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/magnetic-cantilever-clearance/blob/main/study/PREPARATION.md) |
-| [Terrain-map coverage on an ANYmal C traverse](https://github.com/VEDANT1602/foothold-margin-planning/blob/main/manuscript.pdf) | Technical report | October 5–21, 2026 | [Code and results](https://github.com/VEDANT1602/foothold-margin-planning/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/foothold-margin-planning/blob/main/study/PREPARATION.md) |
-| [Two-station dispatch from ten tickets](https://github.com/VEDANT1602/verified-robot-dispatch/blob/main/manuscript.pdf) | Teaching note | August 2–13, 2026 | [Code and results](https://github.com/VEDANT1602/verified-robot-dispatch/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/verified-robot-dispatch/blob/main/study/PREPARATION.md) |
-| [Timing a sixth contact in ellipse centering](https://github.com/VEDANT1602/aperture-contact-localization/blob/main/manuscript.pdf) | Worked geometry example | October 5–21, 2026 | [Code and results](https://github.com/VEDANT1602/aperture-contact-localization/tree/main/study) · [Preparation record](https://github.com/VEDANT1602/aperture-contact-localization/blob/main/study/PREPARATION.md) |
-
-### Computational benchmarks
-
-- [When final stopping distances miss the largest closure during braking](https://github.com/VEDANT1602/DataScienceProject/blob/master/research/braking-clearance/manuscript.pdf) · [Code, data sources and results](research/braking-clearance/study/README.md)
-- [Separating KV reuse from discarded outputs in a single-layer attention benchmark](https://github.com/VEDANT1602/DataScienceProject/blob/master/research/attention-baselines/manuscript.pdf) · [Code, measurements and results](research/attention-baselines/study/README.md)
+The [research library](https://github.com/VEDANT1602/research-library) catalogs the papers, technical reports and worked examples. Each entry links a PDF to the exact version of its code and data notes. The [attention study](research/attention-baselines/study/) includes the timing trials used to distinguish KV reuse from the cost of computing outputs that get discarded.
 
 ## Earlier projects revisited on November 19
 
@@ -87,7 +69,7 @@ The last command reproduces five local experiments and a tiny original recommend
 
 [My engineering method](docs/engineering-method.md) explains the framing and evidence standard. [The project-to-skills map](docs/portfolio-map.md) shows which parts of the implementation demonstrate applied AI, ML systems and customer-facing engineering skills. [The LinkedIn evidence map](docs/linkedin-evidence-map.md) connects public artifacts to professional methods and identifies which historical outcomes require their original records. [Provenance and attribution](docs/provenance.md) separates original implementation, conceptual references and dataset terms.
 
-The 2021 [Netflix exploration notebook](Netflix_Project-8.ipynb) retains its original cell outputs. Its first data-loading cell points to a local CSV outside this repository. The saved actor search spells ‘Tom Cruize’, so its empty result is unreliable. Re-running that analysis requires the original CSV or a schema-compatible licensed copy. The six bundled projects above and the linked standalone repositories are the current starting points.
+I reran the [Netflix catalog exercise](Netflix_Project-8.ipynb) against its original 7,789-row CSV. After removing two duplicate rows, the longest movie was 312 minutes. The 2021 notebook reported 99 because it sorted durations as text. A corrected whole-name search also found two Tom Cruise credits. The notebook opens with the [saved aggregate results](docs/netflix-catalog-summary.json). To recompute them with a licensed local copy, run `python scripts/netflix_catalog.py path/to/catalog.csv`.
 
 ## GPU, vLLM, NVIDIA and Nebius
 

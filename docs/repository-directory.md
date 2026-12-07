@@ -44,9 +44,9 @@ These projects take conceptual direction from [Andres Vourakis's discussion of p
 | Repository | Preserved scope |
 | --- | --- |
 | [FormVision](https://github.com/VEDANT1602/FormVision) | Original OpenCV/MediaPipe exercise notebooks, checkpoints and demonstration videos. |
-| [LLM-Powered Knowledge Base](https://github.com/VEDANT1602/LLM-Powered-Knowledge-Base) | Original small sentence-embedding/cosine-retrieval prototype. |
-| [Cryptocurrency Sentiment Analysis](https://github.com/VEDANT1602/Cryptocurrency-Sentiment-Analysis-System) | Original DistilBERT learning prototype using synthetic statements. |
-| [Heart Disease Prediction](https://github.com/VEDANT1602/Heart-Disease-Prediction-System) | Original multimodal CNN/XGBoost pipeline; expected training data is absent and no clinical validation is claimed. |
+| [LLM-Powered Knowledge Base](https://github.com/VEDANT1602/LLM-Powered-Knowledge-Base) | Four sample passages, a MiniLM retrieval notebook and a comparison against TF-IDF on four authored queries. |
+| [Cryptocurrency Sentiment Analysis](https://github.com/VEDANT1602/Cryptocurrency-Sentiment-Analysis-System) | An eight-comment DistilBERT training example with a training-majority control and one held-out comment per label. |
+| [Heart Disease Prediction](https://github.com/VEDANT1602/Heart-Disease-Prediction-System) | Patient-disjoint image and tabular training with controls on the same held-out rows. The regression suite uses synthetic scans. |
 | [Car Price Prediction](https://github.com/VEDANT1602/Sales-Prediction-of-Cars-using-ML) | Original co-authored ASU report. Divyesh Rathod, Meet Shah and Vedant Thaker retain their credits; runnable source/data is not bundled in that repository. |
 
 Each restored repository retains its original Vedant160297 commits. Later documentation and runnable fixes are tracked in the standalone copies. The [archive manifest](../legacy/migration-manifest.json) records those commits and all 35 file hashes. The existing [archive collection](../legacy/) remains as an additional preserved snapshot.

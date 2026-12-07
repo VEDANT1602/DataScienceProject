@@ -1,8 +1,6 @@
 # Engineering Portfolio
 
-I build recommendation, fraud-review and inference systems around the decision they need to support. A useful model needs more than a score: it needs the right information boundary, a credible comparison and a way to recover when something fails.
-
-The projects below make that approach concrete. Each one starts with a failure mode, changes a mechanism, and records what happened. The reports explain the reasoning; the code, data contracts and run artifacts make the result reproducible. For evidence-aware retrieval, [Evidence Gate](https://github.com/VEDANT1602/evidence-gate) makes the answer, clarify and abstain contract inspectable.
+A fraud investigator can review only so many alerts in a shift. A shopper can carry only so many orders at once. The tables below link those constraints to the actual queues, assignments and held-out measurements used in each experiment.
 
 ## Recommendation & Fulfillment Systems
 
