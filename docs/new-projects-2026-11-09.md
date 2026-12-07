@@ -1,6 +1,6 @@
-# Twenty-two original engineering case studies
+# November 2026 project archive
 
-These new independent portfolio projects follow the same method: narrow the decision, expose a failure mode, implement a different mechanism, compare actual outputs, and retain the limit. They were built in November 2026 for Vedant Thaker with AI implementation assistance.
+Vedant Thaker led this collection. The projects used implementation and editorial assistance under his direction. This index records the source ideas, test counts and publication status for the November work.
 
 The source map contains **10 distinct inspirations from AI Project Gallery, 10 from Machine-Learning-Projects, and two from the 500-project index**. Sources supplied ideas; code, fixtures, model artifacts and measured results are new. No source notebook, dataset, weights, screenshots or reported performance was copied.
 

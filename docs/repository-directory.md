@@ -1,12 +1,6 @@
-# Vedant Thaker: repository directory
+# Repository directory
 
-The [Engineering Portfolio](engineering-portfolio.md) explains the design decisions and recorded results across recommendation and fulfillment, fraud and claims review, and inference and training systems.
-
-The portfolio has focused repositories as well as the original collection. New work has its own problem statement, source, data contract and measured result. Earlier projects retain their original history and credits.
-
-## November 9: twenty-two new repositories
-
-The [new case-study directory](new-projects-2026-11-09.md) records all 22 implemented projects, their engineering decisions and tests. Thirteen separate repositories are published; nine remain prepared locally. It contains ten original redesigns inspired by AI Project Gallery, ten by Machine-Learning-Projects, and two additional projects informed by the 500-project index. The [source map](project-source-map.json) pins references and explains the conceptual-only reuse boundary. The projects span fulfillment, risk, analytics, applied AI, vision and ML infrastructure.
+For the six current portfolio projects, start at the [engineering portfolio](../README.md). The [November archive](new-projects-2026-11-09.md) records the remaining experiments and links to their source ideas.
 
 ## Direct repositories from the original collection
 
